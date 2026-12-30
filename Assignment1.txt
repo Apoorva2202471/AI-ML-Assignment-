@@ -1,0 +1,109 @@
+1). Define Artificial Intelligence?
+     
+     Artificial Intelligence (AI) is when computers and machines are made to think and learn like humans. It allows them to do smart tasks such as understanding what we say,
+     solving problems, recognizing faces or pictures, and making decisions.
+     Examples:  Voice assistants like Siri or Google Assistant that answer your questions.
+                        Face unlock on your phone.
+                        Recommendations on YouTube, Instagram, or Netflix that show you things you might like.
+                        Chatbots that help answer customer questions on websites.
+
+2).What is Machine Learning?
+  
+     Machine Learning Learning from Data Instead of a programmer writing strict rules for everything, the computer is given lots of data to learn from. It looks for patterns on its own         and gets better with practice.
+     Example: Your email app looks at thousands of spam emails to learn what spam looks like, so it can automatically block new ones.
+
+3).Differentiate between AI and ML?
+ 
+     Artificial Intelligence (AI) is the big umbrella the overall idea of making computers smart so they can think, act, and make decisions like humans.
+     Machine Learning (ML) is a part (subset) of AI it is the specific way computers learn from data and experience to improve on their own, without being told exact step-by-step                rules.
+
+ 4).What is Deep Learning?
+
+      Deep Learning (Using "Brain-like" Networks)
+     This is a more advanced type of Machine Learning. It uses layers of algorithms called neural networks, which are loosely inspired by the human brain. This helps the computer           understand very complex things like human speech, faces, or objects in photos.
+     Example: How your phone unlocks just by looking at your face, or how Google Assistant understands your voice.   
+
+5).What is Generative AI?
+     
+     Generative AI (Creating New Things)
+     Instead of just recognizing patterns or sorting information, this approach creates brand-new content based on what it has learned. It can write text, make pictures, compose music,      or write code.
+     Example: Tools like ChatGPT or Gemini writing an essay for you, or an AI tool generating a new image from a text prompt.
+
+6).Explain supervised learning with an example?
+     
+     Supervised Learning is a type of Machine Learning where a computer learns using labeled data meaning you give it both the question (input) and the correct answer (output)          during training.
+    How it works:
+         Training: You feed the computer lots of examples with the right answers already attached.
+         Learning: The computer finds patterns that connect the inputs to the correct outputs.
+         Prediction: When you give it new, unseen data, it uses what it learned to predict the right answer.
+    Example: Email Spam Filter
+                     Training Data: You show the computer thousands of old emails that are already labeled as either "Spam" or "Not Spam."
+                     Learning: The computer notices patterns—like certain words ("win free cash," "urgent prize") or suspicious links—that usually appear in spam emails.
+                     Result: When a brand-new email arrives, the computer checks those patterns and automatically moves it to your Spam folder if it looks suspicious.
+
+7).Explain unsupervised learning with an example?
+
+    Unsupervised Learning is a type of Machine Learning where a computer learns from unlabeled data meaning you only give it the data, with no correct answers or labels             attached. The computer has to explore the data on its own and find hidden patterns, similarities, or groups.
+    How it works:
+             Input: You feed the computer raw data with no labels or instructions on what to look for.
+             Pattern Finding: The computer compares the data points to see which ones are similar and which ones are different.
+             Grouping: It automatically puts similar items together into clusters or groups.
+   Example: Customer Grouping in Shopping Apps
+                    Data: An online shopping app (like Amazon or Flipkart) has information about what millions of people buy, browse, and spend.
+                    Learning: Without anyone manually labeling the customers, the computer spots buying patterns and groups similar shoppers together—for example, people who                                       frequently buy tech gadgets in one group, and people who buy fashion and skincare in another.
+                    Result: The app uses these groups to show relevant product recommendations or targeted offers to each type of shopper.
+8).What is reinforcement learning?
+
+     Reinforcement Learning is a type of Machine Learning where a computer learns by trial and error inside an environment. It gets rewards for good actions and penalties for bad      ones so over time, it figures out the best moves to get the highest reward.
+    How it works:
+         Agent: The computer/AI program that makes decisions.
+         Environment: The world or situation the agent is interacting with.
+         Action: A move or choice the agent makes.
+         Reward / Penalty: Feedback telling the agent whether the action was good or bad.
+         Learning: The agent repeats this loop over and over until it learns the best strategy.
+      Example: Playing a Video Game
+                 Setup: An AI is learning to play a game like Mario or Chess without being given a rulebook.
+                 Trial & Error: At first, it makes random moves. If it runs into an enemy and loses a life, it gets a negative score (penalty). If it collects a coin or wins a point, it gets a positive                   score (reward).
+                  Result: After playing thousands of rounds, the AI learns which moves lead to winning and becomes very good at the game.
+
+9).What is the difference between classification and regression?
+
+     Both Classification and Regression are types of Supervised Learning (where the AI learns from labeled data). The main difference between them is what kind of answer they      predict.
+     Classification predicts a category or label (like "Yes" or "No", "Spam" or "Not Spam").
+     Regression predicts a number or continuous value (like ₹50,000, 32°C, or 85.5%).
+
+10).Why is data important in Machine Learning?
+
+      Data is the fuel that powers Machine Learning. Without data, a Machine Learning model cannot learn anything or make predictions.
+      Here are the main reasons why data is so important in ML:
+                Algorithms learn from data: Instead of following fixed rules written by a programmer, ML models look at data to find patterns and rules on their own.
+                More data usually means better accuracy: Just like practising more questions makes a student better, giving a model more examples helps it make more accurate                 predictions.
+                Quality matters ("Garbage in, garbage out"): If the data is wrong, incomplete, or messy, the model will learn the wrong things and give bad results.
+                Reduces bias: Diverse and balanced data ensures the model works fairly for everyone, instead of only working well for one specific group or situation.
+                Helps handle new situations: Good training data prepares the model to handle real-world data it has never seen before.
+     Example:
+                      If you want an AI to recognize photos of mangoes, showing it just 2 blurry pictures won't help. You need thousands of clear photos of mangoes (ripe, raw, different                       angles, different lighting) so the AI truly learns what a mango looks like.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     
